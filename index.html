@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HR Management Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>HR Management Dashboard</h1>
+  </header>
+  <main>
+    <section class="card">
+      <h2>Employee Directory</h2>
+      <form id="employeeForm">
+        <input type="text" id="empId" placeholder="Emp ID" required>
+        <input type="text" id="empName" placeholder="Name" required>
+        <input type="number" id="empAge" placeholder="Age" required>
+        <input type="text" id="empManager" placeholder="Manager Name" required>
+        <button type="submit">Add Employee</button>
+      </form>
+      <table id="employeeTable">
+        <thead>
+          <tr>
+            <th>ID</th><th>Name</th><th>Age</th><th>Manager</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Leave Requests</h2>
+      <form id="leaveForm">
+        <input type="text" id="leaveName" placeholder="Name" required>
+        <input type="text" id="leaveReason" placeholder="Reason for leave" required>
+        <input type="date" id="leaveDate" required>
+        <button type="submit">Send Request</button>
+      </form>
+      <ul id="leaveList"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Company Events</h2>
+      <form id="eventForm">
+        <input type="text" id="eventTitle" placeholder="Event Title" required>
+        <input type="date" id="eventDate" required>
+        <input type="text" id="eventLocation" placeholder="Location" required>
+        <button type="submit">Add Event</button>
+      </form>
+      <ul id="eventList"></ul>
+    </section>
+    <section class="card">
+      <h2>Meetings</h2>
+      <form id="meetingForm">
+        <input type="text" id="meetingSubject" placeholder="Meeting Subject" required>
+        <input type="date" id="meetingDate" required>
+        <input type="time" id="meetingTime" required>
+        <input type="text" id="meetingPlatform" placeholder="Platform/Link" required>
+        <button type="submit">Schedule Meeting</button>
+      </form>
+      <ul id="meetingList"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
